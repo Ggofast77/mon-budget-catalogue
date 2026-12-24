@@ -2,6 +2,12 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.21.0
+
+- Retour d'un achat, en tout ou partie : remboursement ou avoir, déduit de la dépense d'origine.
+- Avoirs et cartes cadeaux : solde, date limite avec alerte, photo ou PDF du bon.
+- Code-barres ou QR code lu sur une photo, puis affiché en plein écran pour la caisse.
+
 ## 2.20.0
 
 - Assistant de nouvelle année : le budget de l'année en six étapes, validé seulement à la fin.
