@@ -2,6 +2,12 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.20.0
+
+- Assistant de nouvelle année : le budget de l'année en six étapes, validé seulement à la fin.
+- Marche à suivre Apple Pay pour iOS 27.
+- Accueil sur téléphone : toutes les cartes ont la même largeur.
+
 ## 2.19.1
 
 - Paiements Apple Pay envoyés par Raccourcis, à classer dans une enveloppe.
