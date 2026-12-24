@@ -1,0 +1,13 @@
+configuration:
+  ssl:
+    name: Https
+    description: Sert aussi l'application en https (port 8443), avec le certificat ci-dessous. Nécessaire aux notifications sur iPhone.
+  certfile:
+    name: Certificat
+    description: Fichier du certificat dans le dossier /ssl de Home Assistant (fullchain.pem avec le module DuckDNS).
+  keyfile:
+    name: Clé privée
+    description: Fichier de la clé du certificat dans /ssl (privkey.pem avec le module DuckDNS).
+network:
+  80/tcp: Interface web en http
+  443/tcp: Interface web en https (option Https)
