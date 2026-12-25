@@ -1,6 +1,6 @@
 # Fiche du module : Home Assistant y lit la version et télécharge l'image correspondante
 name: Mon budget
-version: "2.21.1"
+version: "2.22.0"
 slug: mon_budget
 # Changer « version » seulement quand l'image de cette version est publiée
 image: ghcr.io/ggofast77/{arch}-mon-budget

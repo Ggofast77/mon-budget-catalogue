@@ -2,6 +2,14 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.22.0
+
+- Intérêts des livrets (Livret A, LDDS, LEP) : acquis à ce jour, projection au 31 décembre, conseil sur la date d'un retrait ou d'un versement, écriture de fin d'année préremplie.
+- Une seule catégorie « Sortie d'épargne », comptée en négatif dans l'épargne au lieu d'un revenu.
+- Essai de restauration d'une sauvegarde une fois par mois, avec alerte en cas d'échec.
+- Sécurité renforcée : aucun script inséré dans une page ne peut s'exécuter.
+- iPhone : l'export CSV et les sauvegardes s'enregistrent avec « Partager ».
+
 ## 2.21.1
 
 - Entretien du code, rien de nouveau à l'écran : beaucoup moins de requêtes à la base pour afficher l'accueil et la prévision.
