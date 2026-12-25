@@ -2,6 +2,11 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.21.1
+
+- Entretien du code, rien de nouveau à l'écran : beaucoup moins de requêtes à la base pour afficher l'accueil et la prévision.
+- Vérifications automatiques renforcées avant chaque publication.
+
 ## 2.21.0
 
 - Retour d'un achat, en tout ou partie : remboursement ou avoir, déduit de la dépense d'origine.
