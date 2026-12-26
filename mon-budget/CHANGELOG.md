@@ -2,6 +2,11 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.23.1
+
+- « Comptes et rapprochement » lisible sur iPhone : liste des comptes avec leur solde du jour, détail par mois, rapprochements en fiches.
+- La page porte partout le même nom, et l'onglet de la page affichée est toujours visible.
+
 ## 2.23.0
 
 - Journal : total débit / crédit des opérations sélectionnées, et sélection sur iPhone.
