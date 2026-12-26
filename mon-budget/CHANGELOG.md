@@ -2,6 +2,15 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.23.0
+
+- Journal : total débit / crédit des opérations sélectionnées, et sélection sur iPhone.
+- Remboursements : catégories remboursables d'office, virements partiels ou groupés reconnus à l'import, clôture proposée.
+- « Je peux me le permettre ? » : l'effet d'une dépense envisagée, avant de la faire.
+- Enveloppe dépassée : l'application propose où prendre l'argent.
+- Découvert prévu jour par jour, même entre deux fins de mois.
+- Journal d'un compte avec + et −, détail de la somme qui rapporte sur un livret.
+
 ## 2.22.0
 
 - Intérêts des livrets (Livret A, LDDS, LEP) : acquis à ce jour, projection au 31 décembre, conseil sur la date d'un retrait ou d'un versement, écriture de fin d'année préremplie.
