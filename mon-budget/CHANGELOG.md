@@ -2,6 +2,12 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.24.0
+
+- Conseils sur l'accueil et en notification : paie reçue, découvert à éviter, argent disponible, revenu attendu, journal en retard, opération comptée deux fois.
+- Prévision : l'épargne prévue sans virement programmé ne crée plus de fausse alerte de découvert.
+- Une paie de fin de mois est placée à son jour habituel.
+
 ## 2.23.1
 
 - « Comptes et rapprochement » lisible sur iPhone : liste des comptes avec leur solde du jour, détail par mois, rapprochements en fiches.
