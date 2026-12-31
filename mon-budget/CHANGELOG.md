@@ -2,6 +2,10 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.26.1
+
+- Énergies : le solde estimé tient compte de l'écart de consommation avec l'an dernier, surtout d'après les derniers relevés.
+
 ## 2.26.0
 
 - Énergies : si Home Assistant suit votre compteur (ZLinky ou équivalent), le relevé s'ouvre déjà rempli, à vérifier puis à enregistrer. Relevés passés et jours Tempo restants retrouvés dans l'historique.
