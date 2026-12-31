@@ -2,6 +2,11 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.25.1
+
+- Énergies : relevé d'un seul compteur depuis sa page, bouton pour retirer une échéance, libellés du contrat plus clairs.
+- iPhone : les champs de date des énergies et des factures ne dépassent plus.
+
 ## 2.25.0
 
 - **Énergies** (électricité et eau mensualisées) : relevé mensuel avec rappel, solde estimé de la facture annuelle, échéancier, somme à mettre de côté.
