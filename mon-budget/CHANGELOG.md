@@ -2,6 +2,12 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.25.0
+
+- **Énergies** (électricité et eau mensualisées) : relevé mensuel avec rappel, solde estimé de la facture annuelle, échéancier, somme à mettre de côté.
+- Comparaison des options Tempo, heures pleines / creuses et Base sur votre propre consommation.
+- **Facture à plusieurs produits** : un prix et une garantie par produit, une seule facture enregistrée.
+
 ## 2.24.0
 
 - Conseils sur l'accueil et en notification : paie reçue, découvert à éviter, argent disponible, revenu attendu, journal en retard, opération comptée deux fois.
