@@ -2,6 +2,11 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 2.26.0
+
+- Énergies : si Home Assistant suit votre compteur (ZLinky ou équivalent), le relevé s'ouvre déjà rempli, à vérifier puis à enregistrer. Relevés passés et jours Tempo restants retrouvés dans l'historique.
+- Nouveau droit demandé : lire les capteurs de Home Assistant. L'application lit seulement ceux que vous choisissez et ne commande aucun appareil.
+
 ## 2.25.1
 
 - Énergies : relevé d'un seul compteur depuis sa page, bouton pour retirer une échéance, libellés du contrat plus clairs.
