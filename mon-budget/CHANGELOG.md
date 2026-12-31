@@ -2,6 +2,14 @@
 
 Le journal complet est dans l'application : Paramètres › Versions.
 
+## 3.0.0
+
+- Nouveau menu à quatre entrées : Aujourd'hui, Journal, Prévoir, Patrimoine, et une recherche de pages.
+- Aujourd'hui : l'argent disponible jusqu'à la paie, puis une seule pile de choses à régler, avec « Annuler ».
+- Prévoir : le mois suivant est déjà rempli, à ajuster et à valider.
+- Paramètres › Pages ouvertes : vos pages les plus ouvertes.
+- La présentation de la version 2 reste disponible dans Paramètres › Mon compte.
+
 ## 2.26.1
 
 - Énergies : le solde estimé tient compte de l'écart de consommation avec l'an dernier, surtout d'après les derniers relevés.
